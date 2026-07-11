@@ -1,7 +1,7 @@
 ## Hi there 👋 I am Krisanth
 
 CSE(AI)'26<br>
-Freelancer, Skilled in Full-Stack Development, AI Agents, Data Analysis, Machine Learning and Data Engineering<br> 
+Freelancer, Skilled in Generative AI, Full-Stack Development, AI Agents, Data Analysis, Machine Learning and Data Engineering<br> 
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Krisanth-21&label=Profile+Views&color=0e75b6&style=flat)
 
